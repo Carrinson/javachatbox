@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Light.Distant?>
+<?import javafx.scene.effect.Lighting?>
+<?import javafx.scene.effect.Shadow?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="398.0" prefWidth="347.0" style="-fx-background-color: wheat;" styleClass="Anchorpane" stylesheets="src/chatbox/style.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="chatbox.FXMLDocumentController">
+    <children>
+        <Button fx:id="button" layoutX="274.0" layoutY="366.0" onAction="#handleButtonAction" prefHeight="28.0" prefWidth="72.0" text="Send" />
+      <TextField layoutY="366.0" prefHeight="28.0" prefWidth="274.0" promptText="Type here..." />
+      <MenuBar prefHeight="28.0" prefWidth="347.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="BOT" />
+        </menus>
+      </MenuBar>
+    </children>
+   <effect>
+      <Lighting>
+         <bumpInput>
+            <Shadow />
+         </bumpInput>
+         <light>
+            <Light.Distant />
+         </light>
+      </Lighting>
+   </effect>
+</AnchorPane>
